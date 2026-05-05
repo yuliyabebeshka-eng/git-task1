@@ -1,0 +1,2 @@
+PostgreSQL - open-source relational database, supports complex queries
+MySQL - popular relational database, widely used in web development
